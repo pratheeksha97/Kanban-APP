@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.task-card {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: grab;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.column {
+  padding: 15px;
+  border-radius: 10px;
+  min-height: 450px;
+}
+
+.todo {
+  background: #e3f2fd;
+}
+
+.inprogress {
+  background: #fff3e0;
+}
+
+.done {
+  background: #e8f5e9;
+}
+
+.header {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 20px 0;
+}
